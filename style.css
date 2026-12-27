@@ -1,0 +1,217 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap');
+
+:root {
+    --black: #080507;
+    --maroon: #5b1025;
+    --burgundy: #841b38;
+    --ivory: #f5e6df;
+    --rose: #c58b91;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(ellipse at 50% 35%, #260b17 0%, transparent 65%),
+        var(--black);
+    color: var(--ivory);
+    font-family: 'DM Sans', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px 16px;
+}
+
+.container {
+    width: 100%;
+    max-width: 480px;
+    text-align: center;
+    padding: 38px 20px;
+}
+
+.decoration {
+    font-size: 35px;
+    color: var(--burgundy);
+    margin-bottom: 24px;
+}
+
+.eyebrow {
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: var(--rose);
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(42px, 12vw, 62px);
+    font-weight: 400;
+    font-style: italic;
+    margin-bottom: 32px;
+}
+
+h1 span {
+    color: var(--rose);
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.divider span {
+    height: 1px;
+    flex: 1;
+    background: var(--maroon);
+}
+
+.divider p {
+    color: var(--rose);
+    font-size: 10px;
+    letter-spacing: 3px;
+    white-space: nowrap;
+}
+
+.subtitle {
+    font-family: 'DM Serif Display', serif;
+    font-size: 23px;
+    font-style: italic;
+    margin-bottom: 25px;
+}
+
+.countdown {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 9px;
+    padding: 19px 10px;
+    background: linear-gradient(145deg, #210914, #10070b);
+    border: 1px solid var(--maroon);
+    border-radius: 19px;
+    box-shadow: 0 12px 35px #00000055;
+}
+
+.time-box {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    align-items: center;
+}
+
+.time-box strong {
+    font-size: clamp(23px, 7vw, 34px);
+    font-weight: 300;
+    font-variant-numeric: tabular-nums;
+}
+
+.time-box small {
+    color: var(--rose);
+    font-size: 8px;
+    letter-spacing: 1px;
+}
+
+.date {
+    margin-top: 24px;
+    color: var(--rose);
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.heart {
+    color: var(--burgundy);
+    font-size: 28px;
+    margin: 30px 0 15px;
+}
+
+h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 25px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.message {
+    max-width: 340px;
+    margin: 17px auto 30px;
+    color: #c4adb3;
+    font-size: 13px;
+    line-height: 1.9;
+    font-weight: 300;
+}
+
+.footer {
+    color: var(--rose);
+    font-size: 9px;
+    letter-spacing: 3px;
+    margin-top: 25px;
+}
+
+.birthday-message {
+    position: fixed;
+    inset: 0;
+    background: #080507f5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.birthday-card {
+    width: 100%;
+    max-width: 350px;
+    padding: 40px 20px;
+    text-align: center;
+    background: #210914;
+    border: 1px solid var(--burgundy);
+    border-radius: 22px;
+}
+
+.birthday-card h2 {
+    color: var(--ivory);
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.birthday-card p {
+    color: var(--rose);
+    line-height: 1.7;
+}
+
+.birthday-star {
+    color: var(--rose);
+    font-size: 35px;
+}
+
+.hidden {
+    display: none;
+}
+
+@media (max-width: 360px) {
+    .container {
+        padding-left: 5px;
+        padding-right: 5px;
+    }
+
+    .countdown {
+        gap: 4px;
+        padding: 17px 5px;
+    }
+
+    .time-box small {
+        font-size: 7px;
+    }
+}
+
+@media (max-height: 650px) {
+    body {
+        align-items: flex-start;
+    }
+}
